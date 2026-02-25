@@ -168,7 +168,7 @@ const prompts: Prompt[] = [
   {
     id: 'clpp',
     initiative: 'CLPP',
-    title: 'Community Link+ Pre-Placement (CLPP) Process',
+    title: 'ComLink+ Progress Packages (CLPP) Process',
     description: 'How is the new referral screening workflow working for you in the field?',
     estimatedTime: '5-10 min',
     guidingQuestions: [
